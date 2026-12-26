@@ -1,5 +1,7 @@
 # Exec Policy Engine
 
+> **ESTADO: DESCONTINUADO / ARCHIVADO (2026-12-26)** — proyecto cancelado: no se encontraron socios/inversores; se conserva como referencia histórica, sin mantenimiento.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/Rust-1.85%2B-blue)](https://www.rust-lang.org)
 [![forbid(unsafe_code)](https://img.shields.io/badge/unsafe-forbidden-red.svg)](https://doc.rust-lang.org/reference/attributes.html)
